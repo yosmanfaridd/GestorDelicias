@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.gestordelicias.ui.PrincipalController"
+            prefWidth="500" prefHeight="400"
+            style="-fx-background-color: #f0f0f0;">
+
+    <VBox alignment="CENTER" spacing="15" prefWidth="400" layoutX="50" layoutY="80">
+        <Label text="Menú Principal" style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+        <Button text="Insumos" prefWidth="200" onAction="#abrirInsumos" />
+        <Button text="Pedidos" prefWidth="200" onAction="#abrirPedidos" />
+        <Button text="Movimientos" prefWidth="200" onAction="#abrirMovimientos" />
+        <Button text="Reportes" prefWidth="200" onAction="#abrirReportes" />
+    </VBox>
+</AnchorPane>
